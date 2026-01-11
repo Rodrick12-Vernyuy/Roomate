@@ -5,7 +5,7 @@ import ThemeToggle from "../layouts/ThemeToggle";
 import toast from "react-hot-toast";
 
 // Icons
-import { FiHome, FiLogOut, FiPlusCircle, FiList } from "react-icons/fi";
+import { FiHome, FiLogOut, FiPlusCircle, FiList, FiUser } from "react-icons/fi";
 
 const DashboardLayout = () => {
   const { user, logout } = useContext(AuthContext);
@@ -81,6 +81,12 @@ const DashboardLayout = () => {
               <NavLink to="/dashboard/add-lists" className="flex items-center gap-2">
                 <FiPlusCircle className="text-lg" />
                 Add List
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/dashboard/profile" className="flex items-center gap-2">
+                <FiUser className="text-lg" />
+                My Profile
               </NavLink>
             </li>
           </div>

@@ -334,6 +334,7 @@ import DashboardLayout from "../layouts/DashboardLayout";
 import DashboardWelcome from "../pages/DashboardWelcome";
 import UpdateList from "../pages/UpdateList";
 import AboutUs from "../pages/About";
+import Profile from "../pages/Profile";
 
 // Firebase imports
 import { initializeApp } from "firebase/app";
@@ -515,6 +516,10 @@ const router = createBrowserRouter([
         path: "update/:id",
         loader: firebaseLoaders.singleListing,
         element: <UpdateList />,
+      },
+      {
+        path: "profile",
+        element: <Profile />,
       },
     ],
   },

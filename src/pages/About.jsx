@@ -1,9 +1,11 @@
 import React, { useEffect } from "react";
-import client1 from '../assets/client1.jpg'
-import client2 from '../assets/client2.jpg'
-import client3 from '../assets/client3.jpg'
+import developer1 from '../assets/developer1 .jpg'
+import developer2 from '../assets/developer2.jpg'
+import developer3 from '../assets/developer 3.jpg'
+import developer5 from '../assets/developer5.jpg'
 import about from '../assets/about.png'
-import ghost from '../assets/ghost.jpeg'
+import propic from '../assets/propic.jpg'
+import SM from '../assets/SM.jpg'
 import { FaUsers, FaLightbulb, FaHandsHelping, FaCheckCircle, FaStar } from "react-icons/fa"; // Importing icons for visual appeal
 
 const AboutUs = () => {
@@ -14,25 +16,47 @@ const AboutUs = () => {
   const teamMembers = [
     {
       id: 1,
-      name: "Guegouo M. Guiddel",
-      role: "CEO & Co-founder",
-      image: ghost,
-      bio: "Alice envisioned Roommate Finder to simplify co-living, bringing years of experience in tech startups and community building.",
+      name: "MAHBA SAPHIA Escher",
+      role: "Scrum Master",
+      image: SM,
+      bio: "MAHBA SAPHIA Escher envisioned Roommate Finder to simplify co-living, bringing years of experience in tech startups and community building.",
     },
     {
       id: 2,
-      name: "Guegouo M. Guiddel",
-      role: "CTO & Co-founder",
-      image: ghost,
-      bio: "Bob leads our engineering efforts, passionate about creating robust and scalable solutions for seamless user experiences.",
+      name: "Lum Nchifor",
+      role: "Developer",
+      image: propic,
+      bio: "Lum is passionate about creating robust and scalable solutions for seamless user experiences.",
     },
-    {
+   {
       id: 3,
-      name: "Guegouo M. Guiddel",
-      role: "Head of Community",
-      image: ghost,
-      bio: "Carol ensures our community thrives, focusing on user support and fostering a positive environment for all members.",
+      name: "Yufenyuy Rodrick Vernyuy",
+      role: "Developer",
+      image: developer1,
+      bio: "Yufenyuy Rodrick Vernyuy is dedicated to building a supportive and inclusive community for all users.",
     },
+       {
+      id: 4,
+      name: "TSAFACK NGOUFACK Ernis Merkel",
+      role: "Developer",
+      image: developer2,
+      bio: ".",
+    },
+   {
+      id: 5,
+      name: "KENMOGNE Kobiwa",
+      role: "Developer",
+      image: developer3,
+      bio: ".",
+    },
+   {
+      id: 6,
+      name: "FAVOUR FIANDO DOTTA",
+      role: "Developer",
+      image: developer5,
+      bio: ".",
+    },
+   
   ];
 
   const testimonials = [
